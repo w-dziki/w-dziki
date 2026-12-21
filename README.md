@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Wojciech
 
-<!--
-**w-dziki/w-dziki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I hold an MSc in Electrical Engineering from the Silesian University of Technology
+and I'm moving into IT, with a focus on automation and AI.
 
-Here are some ideas to get you started:
+**Currently learning:** Python, Power Automate, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Side projects (private):** a trading website for my gaming guild, Discord bots,
+small Godot games - built mostly with AI assistance
+
+**Languages:** Polish (native), English (C1), French (basic)
+
+**Contact:** [LinkedIn](https://www.linkedin.com/in/wojciech-dziki/)
