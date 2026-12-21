@@ -1,13 +1,3 @@
-# Hi, I'm Wojciech
+![Wojciech Dziki - MSc Electrical Engineering, moving into automation and AI. Learning Python, Power Automate, Git. Polish, English C1, French basic.](card.svg)
 
-I hold an MSc in Electrical Engineering from the Silesian University of Technology
-and I'm moving into IT, with a focus on automation and AI.
-
-**Currently learning:** Python, Power Automate, Git
-
-**Side projects (private):** a trading website for my gaming guild, Discord bots,
-small Godot games - built mostly with AI assistance
-
-**Languages:** Polish (native), English (C1), French (basic)
-
-**Contact:** [LinkedIn](https://www.linkedin.com/in/wojciech-dziki/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2)](https://www.linkedin.com/in/wojciech-dziki/)
